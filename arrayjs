@@ -1,0 +1,86 @@
+//Arrays 
+  /*let skills=['html','css','js','nodejs'];
+
+  let [skills1,skills2,skills3]=skills;
+  console.log(skills2);
+    */
+let arr = ["html", "css", "js", "node"];
+
+console.log("Original:", arr);
+
+// 1. Access
+console.log("First element:", arr[0]);
+
+// 2. Modify
+arr[1] = "bootstrap";
+console.log("After modify:", arr);
+
+// 3. Add
+arr.push("react");        // add at end
+arr.unshift("c");         // add at start
+console.log("After push & unshift:", arr);
+
+// 4. Remove
+arr.pop();                // remove from end
+arr.shift();              // remove from start
+console.log("After pop & shift:", arr);
+
+// 5. Length
+console.log("Length:", arr.length);
+
+// 6. Search
+console.log("Includes js?", arr.includes("js"));
+console.log("Index of js:", arr.indexOf("js"));
+
+// 7. Slice (no change to original)
+let part = arr.slice(1, 3);
+console.log("Slice part:", part);
+console.log("After slice arr:", arr);
+
+// 8. Splice (changes original)
+arr.splice(1, 1, "tailwind"); // remove 1, insert "tailwind"
+console.log("After splice:", arr);
+
+// 9. Loop
+console.log("forEach:");
+arr.forEach(x => console.log(x));
+
+// 10. Map (transform)
+let upper = arr.map(x => x.toUpperCase());
+console.log("Map to upper:", upper);
+
+// 11. Filter
+let onlyJs = arr.filter(x => x.includes("js"));
+console.log("Filter js:", onlyJs);
+
+// 12. Reduce
+let combined = arr.reduce((a, b) => a + "-" + b);
+console.log("Reduce combine:", combined);
+
+// 13. Sort & Reverse
+arr.sort();
+console.log("Sorted:", arr);
+
+arr.reverse();
+console.log("Reversed:", arr);
+
+// 14. Merge
+let arr2 = ["mongo", "express"];
+let merged = arr.concat(arr2);
+console.log("Merged:", merged);
+
+// 15. Spread merge
+let merged2 = [...arr, ...arr2];
+console.log("Merged using spread:", merged2);
+
+// 16. Destructuring
+let [a, b, c] = arr;
+console.log("Destructured:", a, b, c);
+
+// 17. Join
+let str = arr.join(", ");
+console.log("Join to string:", str);
+
+// 18. Clear array
+arr.length = 0;
+console.log("After clear:", arr);
